@@ -1,7 +1,7 @@
 
 
 ---
-title: "Produktivstart: DIGG aus Orbis im UKSH"
+title: "Produktivstart: DIGG aus ORBIS im UKSH"
 date: 2026-12-02
 category: "Pressemitteilung"
 description: "**Geburtsanzeige als digitaler End-to-End Prozess: Universitätsklinikum Schleswig-Holstein startet digitale Geburtsanzeige DIGG von Vertama**"
