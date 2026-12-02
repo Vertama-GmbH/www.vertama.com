@@ -6,7 +6,7 @@ date: 2026-12-02
 category: "Pressemitteilung"
 description: "**Geburtsanzeige als digitaler End-to-End Prozess: Universitätsklinikum Schleswig-Holstein startet digitale Geburtsanzeige DIGG von Vertama**"
 
-cover_image: "assets/images/news/PM_DIGG_Orbis_UKSH.jpeg"
+cover_image: "/assets/images/news/PM_DIGG_Orbis_UKSH.jpeg"
 cover_alt: "Dedalus UKSH Vertama Logo"
 
 ---
