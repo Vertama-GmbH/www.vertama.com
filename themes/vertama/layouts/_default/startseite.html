@@ -218,7 +218,7 @@ NEWS CARD (Flexibel für Bild, Video oder beides)
             {{ .Title }}
           </h3>
           <p class="text-slate-500 text-base mb-5">
-            {{ .Description | default (.Summary | plainify | truncate 120) }}
+            {{ with .Description }}{{ . | markdownify }}{{ else }}{{ .Summary | plainify | truncate 120 }}{{ end }}
           </p>
         </div>
         <div class="flex items-center gap-6 pt-4 border-t border-slate-100">

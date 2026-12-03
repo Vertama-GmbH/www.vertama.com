@@ -46,7 +46,7 @@
             {{ .Date.Format "02.01.2006" }}
           </time>
           <p class="text-slate-500 text-sm leading-relaxed col-start-1">
-            {{ with .Params.description }}{{ . | truncate 120 }}{{ else }}{{ .Summary | plainify | truncate 120 }}{{ end }}
+            {{ with .Params.description }}{{ . | markdownify | truncate 120 }}{{ else }}{{ .Summary | plainify | truncate 120 }}{{ end }}
           </p>
           {{ with .Params.sources }}
           <div class="col-start-1 mt-1 flex flex-wrap gap-x-3 gap-y-1 items-center">

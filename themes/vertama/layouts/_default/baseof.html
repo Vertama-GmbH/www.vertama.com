@@ -6,7 +6,7 @@
     <title>{{ block "title" . }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
 
     <!-- Description (SEO + Screen Reader context) -->
-    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+    <meta name="description" content="{{ with .Description }}{{ . | markdownify | plainify }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 
     <!-- Theme color for mobile browsers -->
     <meta name="theme-color" content="{{ .Site.Params.brand.themeColor | default "#005e7b" }}">
