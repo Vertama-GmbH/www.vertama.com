@@ -9,6 +9,9 @@ description: "**Geburtsanzeige als digitaler End-to-End Prozess: Universitätskl
 cover_image: "/assets/images/news/PM_DIGG_Orbis_UKSH.jpeg"
 cover_alt: "Dedalus UKSH Vertama Logo"
 
+sources:
+  - url: "https://e-health-com.de/details-unternehmensnews/geburtsanzeige-als-digitaler-end-to-end-prozess-universitaetsklinikum-schleswig-holstein-startet-dig/)"
+    label: "e-health-com.de"
 ---
 **Pressemitteilung**
 
