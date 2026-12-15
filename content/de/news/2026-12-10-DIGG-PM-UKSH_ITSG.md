@@ -8,7 +8,7 @@ description: "**Wieder ein gedrucktes Formular weniger: Geburtsanzeigen werden j
 cover_image: "/assets/images/news/2026-12-10-DIGG-PM-UKSH_ITSG/2026-11-Digitale-Geburtsmeldung-Headerbilder-genAI_UKSH_ITSG.jpg"
 cover_caption: "© UKSH Gesellschaft für IT Services mbH"
 sources:
-  - url: "https://e-health-com.de/details-unternehmensnews/geburtsanzeige-als-digitaler-end-to-end-prozess-universitaetsklinikum-schleswig-holstein-startet-dig/](https://itsg.uksh.de/Aktuelles/News/2026/Wieder+ein+gedrucktes+Formular+weniger_+Geburtsanzeigen+werden+jetzt+digital+%C3%BCbermittelt-p-3026.html](https://itsg.uksh.de/Aktuelles/News/2026/Wieder+ein+gedrucktes+Formular+weniger_+Geburtsanzeigen+werden+jetzt+digital+%C3%BCbermittelt-p-3026.html"
+  - url: "https://itsg.uksh.de/Aktuelles/News/2026/Wieder+ein+gedrucktes+Formular+weniger_+Geburtsanzeigen+werden+jetzt+digital+%C3%BCbermittelt-p-3026.html"
     label: "UKSH Gesellschaft für IT Services mbH"
 
 ---
