@@ -6,7 +6,7 @@ category: "Pressemitteilung"
 description: "**Wieder ein gedrucktes Formular weniger: Geburtsanzeigen werden jetzt digital übermittelt**"
 
 cover_image: "/assets/images/news/2026-12-10-DIGG-PM-UKSH_ITSG/2026-11-Digitale-Geburtsmeldung-Headerbilder-genAI_UKSH_ITSG.jpg"
-cover_caption: "UKSH Gesellschaft für IT Services mbH"
+cover_caption: "© UKSH Gesellschaft für IT Services mbH"
 sources:
   - url: "https://e-health-com.de/details-unternehmensnews/geburtsanzeige-als-digitaler-end-to-end-prozess-universitaetsklinikum-schleswig-holstein-startet-dig/](https://itsg.uksh.de/Aktuelles/News/2026/Wieder+ein+gedrucktes+Formular+weniger_+Geburtsanzeigen+werden+jetzt+digital+%C3%BCbermittelt-p-3026.html](https://itsg.uksh.de/Aktuelles/News/2026/Wieder+ein+gedrucktes+Formular+weniger_+Geburtsanzeigen+werden+jetzt+digital+%C3%BCbermittelt-p-3026.html"
     label: "UKSH Gesellschaft für IT Services mbH"
@@ -26,7 +26,7 @@ Digitalisierung bedeutet dabei weit mehr als bestehende Formulare lediglich zu s
 
 ## Digitale Übermittlung auf Knopfdruck: Weniger Aufwand für alle Beteiligten
 
-{{< bild src="/assets/images/news/2026-12-10-DIGG-PM-UKSH_ITSG/2026-11-Digitale-Geburtsmeldung-Image1_UKSH_ITSG.png" alt="Einblick klinischer Arbeitsplatz Orbis Aufruf Geburtsanzeige" size="medium" float="right" caption="Die digitale Geburtsanzeige kann direkt aus dem Krankenhausinformationssystem auf Knopfdruck gestartet werden." >}}
+{{< bild src="/assets/images/news/2026-12-10-DIGG-PM-UKSH_ITSG/2026-11-Digitale-Geburtsmeldung-Image1_UKSH_ITSG.png" alt="Einblick klinischer Arbeitsplatz Orbis Aufruf Geburtsanzeige" size="medium" float="right" caption="Die digitale Geburtsanzeige kann direkt aus dem Krankenhausinformationssystem auf Knopfdruck gestartet werden. © UKSH ITSG" >}}
 
 Die Besonderheit: Die Meldung an das Standesamt wird direkt aus dem zentralen Krankenhausinformationssystem (ORBIS) gestartet, in dem die Geburtsdaten bereits vorliegen. Nach manueller Freigabe wird die Meldung automatisiert an das zuständige Standesamt übermittelt und die Sendebestätigung automatisch gespeichert.
 
@@ -34,7 +34,7 @@ Mit der neuen Umsetzung unterstreicht die UKSH ITSG ihren Anspruch, die Digitali
 
 Für die Mitarbeitenden im Klinikum bedeutet die digitale Geburtsmeldung vor allem eine spürbare Vereinfachung: Druck- und Versandaufwand entfallen, die Bearbeitung wird beschleunigt und die Abläufe werden effizienter. Gleichzeitig sinken die Kosten und der Papierverbrauch. Davon profitieren auch die Eltern, deren Vorgänge schneller weiterbearbeitet werden können.
 
-{{< bild src="/assets/images/news/2026-12-10-DIGG-PM-UKSH_ITSG/2026-11-Digitale-Geburtsmeldung-Image2_UKSH_ITSG.png" alt="Einblick klinischer Arbeitsplatz Orbis Meldebestätigung" size="medium" float="left" caption="Nach manueller Bestätigung und dem Absenden der Meldung wird der Sendebericht direkt angezeigt und in der Akte gespeichert." >}}
+{{< bild src="/assets/images/news/2026-12-10-DIGG-PM-UKSH_ITSG/2026-11-Digitale-Geburtsmeldung-Image2_UKSH_ITSG.png" alt="Einblick klinischer Arbeitsplatz Orbis Meldebestätigung" size="medium" float="left" caption="Nach manueller Bestätigung und dem Absenden der Meldung wird der Sendebericht direkt angezeigt und in der Akte gespeichert. © UKSH ITSG" >}}
 
 „_Digitalisierung entfaltet ihren Mehrwert, wenn Prozesse ganzheitlich gedacht und nahtlos in die bestehenden Arbeitsabläufe integriert werden. Als IT-Partner des UKSH treiben wir diesen Wandel gemeinsam mit den Anwendungsherstellern aktiv voran. Die digitale Geburtsanzeige ist ein gutes Beispiel dafür: Sie entlastet unsere Kolleginnen und Kollegen, spart Zeit und Kosten und unterstützt eine zukunftsorientierte Prozessgestaltung_“, sagt Rudolf Dück, CIO des UKSH und Geschäftsführer der UKSH ITSG.  
 
