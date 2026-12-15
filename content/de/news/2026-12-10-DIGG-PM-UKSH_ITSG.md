@@ -1,6 +1,6 @@
 
 ---
-title: "#Pressemitteilung UKSH Gesellschaft für IT Services mbH "
+title: "Pressemitteilung UKSH Gesellschaft für IT Services mbH "
 date: 2026-12-10
 category: "Pressemitteilung"
 description: "**Wieder ein gedrucktes Formular weniger: Geburtsanzeigen werden jetzt digital übermittelt**"
