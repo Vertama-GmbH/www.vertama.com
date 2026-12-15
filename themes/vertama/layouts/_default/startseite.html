@@ -200,7 +200,9 @@ NEWS CARD (Flexibel für Bild, Video oder beides)
                     {{ if eq $fit "contain" }}object-contain max-h-[280px] lg:max-h-none
                     {{ else if eq $fit "scale-down" }}object-scale-down max-h-[280px] lg:max-h-none
                     {{ else }}object-cover{{ end }}
+                    {{ with .Params.cover_caption }}lg:flex-1 lg:min-h-0{{ end }}
                     group-hover:scale-105 transition-transform duration-500">
+        {{ with .Params.cover_caption }}<p class="mt-2 px-2 w-full text-xs text-slate-400 text-center line-clamp-2">{{ . | markdownify }}</p>{{ end }}
         {{ end }}
       </div>
       {{ end }}

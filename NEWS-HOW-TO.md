@@ -15,6 +15,8 @@ Der typische Ablauf für eine neue Meldung:
 5. **Medien ablegen** (optional) — Bilder und Videos in die entsprechenden Ordner (siehe unten).
 6. **Englische Version** — immer beide Sprachen. EN-Artikel darf kürzer sein; wenn Quellen auf Deutsch sind, kurz hinweisen.
 7. **`translationKey`** — gleicher Wert in DE + EN, Format: `news-YYYY-MM-DD-slug`.
+   Die automatische Prüfung (`scripts/validate_news.py`) meldet einen Fehler, wenn der
+   `translationKey` fehlt, doppelt vergeben ist oder eine Sprachversion fehlt.
 8. **Committen & pushen.**
 
 ### Tonalität
@@ -78,6 +80,7 @@ Zweiter Absatz hier.
 | `translationKey` | — | Gleicher Wert in DE + EN verknüpft die Sprachversionen. Format: `"news-YYYY-MM-DD-slug"` |
 | `cover_image` | — | Pfad zum Titelbild — erscheint auf der Übersichtsseite und oben im Artikel wenn kein `cover_video` gesetzt ist. |
 | `cover_alt` | ✅ *(wenn `cover_image` gesetzt)* | Beschreibung des Titelbilds — Pflicht sobald `cover_image` gesetzt ist. |
+| `cover_caption` | — | Sichtbare Bildunterschrift unter dem Titelbild, z.B. abgebildete Personen und Fotonachweis. Erscheint im Artikel vollständig; im Highlight-Slider und auf der Startseite auf zwei Zeilen gekürzt. Nicht dasselbe wie `cover_alt`: der Alt-Text beschreibt das Bild für Screenreader und ist nicht sichtbar — kurz halten. |
 | `cover_fit` | — | Darstellung des Titelbilds. `scale-down` (**Standard**) skaliert das Bild nur herunter, wenn es größer als der Rahmen ist (schneidet nichts ab). `cover` füllt den Rahmen komplett aus (kann Ränder abschneiden). `contain` skaliert das Bild immer komplett in den Bereich ein. |
 | `cover_focus` | — | Fokuspunkt bei `cover_fit: cover`. Steuert welcher Bildbereich sichtbar bleibt. Standard: `center`. Weitere Werte: `top`, `bottom`, `left`, `right`, `50% 20%` (custom). |
 | `cover_video` | — | Video anstelle des Titelbilds auf der Detailseite. Entweder ein Pfad zu einem lokalen MP4 (z.B. `/assets/videos/news/slug/demo.mp4`) **oder** eine bereits einbettungsfähige `https`-URL (z.B. `https://www.youtube.com/embed/VIDEO-ID` — **keine** normale `youtube.com/watch?v=...`-URL, die wird von YouTube per X-Frame-Options blockiert). Auf der Übersichtsseite wird weiterhin `cover_image` angezeigt. |
@@ -107,6 +110,11 @@ cover_image: "/assets/images/news/2026-03-20-produktlaunch/cover.webp"
 cover_alt: "Vorschaubild"
 cover_fit: "cover"
 cover_focus: "top"
+
+# Titelbild mit Bildunterschrift (z.B. Gruppenfoto)
+cover_image: "/assets/images/news/2026-03-20-produktlaunch/cover.jpg"
+cover_alt: "Gruppenfoto beim Projektstart"
+cover_caption: "Von links nach rechts: Erika Musterfrau, Max Mustermann. Foto: Klinikum Musterstadt."
 
 # Mit Cover-Video — Bild erscheint auf Übersicht, Video auf Detailseite
 cover_image: "/assets/images/news/2026-03-20-produktlaunch/cover.webp"
