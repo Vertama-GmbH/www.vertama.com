@@ -1,6 +1,6 @@
 
 ---
-title: "2026-12-14-PM-Stadt_Braunschweig_DIGG"
+title: "Pressemitteilung Stadt Braunschweig zu DIGG"
 date: 2026-12-14
 category: "Pressemitteilung"
 description: "Stadt digitalisiert Geburtsanzeigen"
