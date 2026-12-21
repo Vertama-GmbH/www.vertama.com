@@ -1,9 +1,9 @@
 
 ---
-title: "##2026-12-14-PM-Stadt_Braunschweig_DIGG"
+title: "2026-12-14-PM-Stadt_Braunschweig_DIGG"
 date: 2026-12-14
 category: "Pressemitteilung"
-description: "#Stadt digitalisiert Geburtsanzeigen"
+description: "Stadt digitalisiert Geburtsanzeigen"
 
 cover_image: "/assets/images/news/PM_Stadt_Braunschweig_DIGG.png"
 cover_caption: "Stadt Braunschweig"
